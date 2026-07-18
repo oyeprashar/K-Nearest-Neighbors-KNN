@@ -1,13 +1,8 @@
-from distutils.dep_util import newer_pairwise
-from os import access
-
 import numpy as np
-
 from knn import Knn
 from matplotlib.colors import ListedColormap
 from sklearn import datasets
 from sklearn.model_selection import train_test_split
-import matplotlib.pyplot as plt
 
 # creates a color map where 0 is red 1 is green and 2 is blue
 cmap = ListedColormap(['#FF0000','#00FF00','#0000FF'])
